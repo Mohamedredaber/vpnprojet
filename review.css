@@ -1,0 +1,131 @@
+.container_reveiw
+{
+    display: flex;
+    align-items: center;
+   
+    min-height: 80px;
+    min-width: 85%;
+    box-shadow: 0 2px 10px;
+    border-radius: 20px;
+    margin: 30px 7%;
+    position: relative;
+}
+.container_reveiw>div
+{
+    padding: 20px 30px;
+}
+.cyber {
+    width: 150px;
+}
+.parent_logo
+{
+    display: flex;
+    justify-content: baseline;
+}
+.image_logo
+{
+    width: 45px;
+}
+input
+{
+    border: solid 1px ;
+    border-radius: 8px;
+    background-color: orangered;
+    width: 140px;
+    height: 45px;
+    margin-right: 40px;
+    text-align: center;
+    font-size: 1.5em;
+    color: aliceblue;
+    font-weight: bold;
+    width: fit-content;
+    
+}
+input:hover
+{ font-size: 1.6em;
+    background-color: #40E0D0	;
+    color: black;  
+    width: fit-content;
+    height: 50px; 
+}
+input:active
+{
+    background-color: yellow;
+    color: rgb(36, 74, 77);  
+    width: 150px;
+    height: 50px; 
+}
+.star-list {
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+    display: flex; 
+}
+
+.star {
+    color: gold;
+    font-size: 26px;
+    margin-right: 5px;
+}
+
+.half-star {
+    background: linear-gradient(to right, gold 50%, gray 50%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: gold;
+    font-size: 26px;
+    margin-right: 5px;
+}
+.Quarter-star
+ {
+    background: linear-gradient(to right, gold 30%, gray 70%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: gold;
+    font-size: 26px;
+    margin-right: 5px;
+}
+.max-star
+ {
+    background: linear-gradient(to right, gold 60%, gray 40%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: gold;
+    font-size: 26px;
+    margin-right: 5px;
+}
+.rank
+{
+    font-size: 60px;
+    padding: 0px;
+    margin: 0px 10px;
+    color: #00917c;
+}
+.vindor1
+{
+    background-color: #00917c;
+    width: 40px;
+    height: 30px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    color: aliceblue;
+    border-radius: 20px 0px;
+    font-size: 1.5em;
+    padding-left: 20px;
+}
+h1{
+    text-align: center;
+}
+@font-face {
+    font-family: myFirstFont;
+    src: url(calibre-font-family-1732028152-0/TestCalibre-Thin-BF661746edb928b.otf);
+  }
+  .text_review{
+    font-family: myFirstFont;
+    font-size: 20px;
+  }
+  .rating-label{
+    color:red ;
+font-weight: bold;  }
+

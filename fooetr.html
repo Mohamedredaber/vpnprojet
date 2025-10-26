@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hello</title>
+    <style>
+        footer {
+            width: 100%;
+            position: absolute;
+            bottom: 0%;
+            background: linear-gradient(to right, #00093c, #2d0b00);
+            color: #fff;
+            padding: 80px 0 30px;
+            border-top-left-radius: 125px;
+            font-size: 18px;
+            line-height: 20px;
+        }
+        .row
+        {
+            width: 85%;
+            margin: auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            justify-content: space-between;
+        }
+        .col
+        {
+            flex-basis: 20%;
+            padding: 10px;
+        }
+        .row >.col>div:first-child {
+            display: flex;
+            /* justify-content: baseline; */
+            align-items: center;
+        } 
+
+        .logo {
+            color: rgb(122, 113, 113);
+            text-decoration: none;
+            font-size: 32px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px #d6bcbc;
+        }
+
+        .image_logo {
+            width: 50px;
+        }
+        .col .titlefooter{
+            width: fit-content;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        .email-id
+        {
+            width: fit-content;
+            border-bottom: 1px solid #ccc;
+            margin: 20px 0px;
+        }
+        .grand-list-footer .list-footer{
+            list-style: none;
+            margin-bottom: 12px;
+        }
+        .grand-list-footer .list-footer a
+        {
+            text-decoration: none;
+            color: #fff;
+        }
+        .inputfooter
+        {
+            padding-bottom: 15px;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 50px;
+        }
+        .inputfooter input
+        {
+            width: 100%;
+            background: transparent;
+            color: #ccc;
+            border: 0;
+            outline: none;
+        }
+        .inputfooter button
+        {
+            background:transparent;
+            border: 0;
+            outline: none;
+            cursor: pointer;
+        }
+        /* .inputfooter button span
+        {
+            font-size: 16px;
+            color: #ccc;
+        } */
+    </style>
+</head>
+
+<body>
+
+    <footer>
+        <div class="row">
+            <div class="col">
+                <div>
+                <img src="imagesVpn/logoVPN.png" alt="logovpn7" class="image_logo">
+                <a href="" class="logo">top 7 vpn</a></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo vel suscipit corporis illum hic
+                    perferendis recusandae ab deleniti temporibus doloremque?</p>
+            </div>
+            <div class="col">
+                <h3 class="titlefooter">Office</h3>
+                <p>top7vpn</p>
+                <p>CMC tanger,morocco</p>
+                <p class="email-id">top7vpn@gmail.com</p>
+                <p>0512345678</p>
+            </div>
+           
+            <div class="col">
+                <h3 class="titlefooter">links</h3>
+                <ul class="grand-list-footer">
+                        <li class="list-footer"><a href="">Home</a></li>
+                        <li class="list-footer"><a href="">Serveces</a></li>
+                        <li class="list-footer"><a href="">Reviews</a></li>
+                        <li class="list-footer"><a href="">About Us</a></li>
+                        <li class="list-footer"><a href="">contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="col">
+                <h3>Newsletter</h3>
+                <form action="fichierphp" class="inputfooter">
+                    <input type="email" placeholder="enter you email" required>
+                    <button type="submit" value="send"></button>
+                </form>
+            </div>
+
+        </div>
+        <div style="text-align: center;">
+            
+        </div>
+    </footer>
+</body>
+
+</html>

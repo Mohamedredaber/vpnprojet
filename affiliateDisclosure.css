@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body and background styling */
+  body {
+    font-family: Arial, sans-serif;
+    /* background-image: linear-gradient(to bottom,#00b585 50px ,transparent 80%); */
+    background: linear-gradient(to bottom, #afe7f0 10.87%, #fff  60%);
+    color: #fff;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  
+  .disclosure-container {
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+  }
+  
+  h1 {
+    color: #fff;
+    margin-bottom: 20px;
+  }
+  
+  p {
+    color: #fff;
+    line-height: 1.6;
+  }

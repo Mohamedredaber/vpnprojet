@@ -1,0 +1,149 @@
+
+body{
+    background-image: linear-gradient(to bottom,#40e0d0 50px ,transparent 25%);
+    height: 100%;
+    width: 100%;
+    display: flex;
+
+    margin: 0;
+    justify-content: center;
+}
+.container{
+    width: 95%;
+    height: 95%;
+    background-color: white;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 95%;
+    margin: auto;
+    padding: 20px 0;
+}
+.parent_logo{
+    display: flex;
+    justify-content: baseline;
+
+}
+nav .logo{
+    color: rgb(122, 113, 113);
+    text-decoration: none;
+    font-size: 32px;
+    letter-spacing: 3px;
+    text-transform: uppercase  ;
+    text-shadow:  2px 2px #d6bcbc;
+}
+.img_service{
+    width: 30px;
+}
+.img_logo{
+    width: 40px;
+}
+ .grand_menu > li {
+    display: inline-block;
+    margin: 0 6px;
+    position: relative;
+
+}
+.grand_menu > li a{
+    text-decoration: none;
+    font-size: 28px;
+    color: black;
+    padding: 0px 20px 10px;
+}
+.grand_menu > li a:hover{
+  
+}
+.grand_menu > li > a::after{
+    content: "";
+    position: absolute;
+    background-color: black;
+    height: 3px;
+    width: 0%;
+    left: 0;
+    bottom: -1px;
+    /* transform: scaleX(0);
+    transition: transform 0.2s linear; */
+    transition: 500ms ease-out;
+}
+.grand_menu > li> a:hover:after{
+    width: 100%;
+    /* transform: scaleX(1); */
+}
+    ul{
+    list-style-type: none;
+    padding: 0px;
+}
+li{
+    margin: 10px 0px;
+    font-family: myFirstFont;
+    font-size: 20PX;}
+.menu{
+    position: absolute;
+    top: 110%;
+    left: 0;
+    background-color: #c0bebe66;
+    list-style-type: none;
+    display: none; 
+    min-width: 100px;
+    
+    z-index: 1; 
+   
+   
+}
+
+.menu li {
+    text-decoration: none;
+    display: inline-block;
+    border: solid 1px rgb(239, 239, 239);
+    padding: 7px 0px;
+    margin: 0;
+    border-radius: 10px;
+    white-space: pre ;
+
+    
+}
+
+.grand_menu :hover .menu{
+    display: inline-block;
+
+}
+.menu>li a:hover
+{
+    font-size: 1.5em;
+    color: #00917c;
+}
+@media only screen and (max-width: 1000px){
+    nav{
+        display: inline-block;
+
+    }
+    .parent_logo{
+        width: 70%;
+        margin: auto;
+    }
+    .grand_menu{
+
+        display: flex;
+        justify-content: center;
+        width: 60%;
+        margin: auto;
+        padding-left: 20PX;
+
+    }
+    .grand_menu > li{
+        flex: 1; 
+
+        color: white;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 18px;
+        transition: all 0.3s ease;
+
+    }
+}
